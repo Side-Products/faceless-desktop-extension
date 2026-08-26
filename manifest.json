@@ -1,0 +1,54 @@
+{
+  "manifest_version": "0.2",
+  "name": "faceless",
+  "display_name": "Faceless",
+  "version": "1.1.10",
+  "description": "Create, render and publish AI faceless videos with Faceless.so.",
+  "long_description": "Turn a script or topic into a finished faceless video: AI voiceover, visuals, captions and music, rendered in the cloud. Publish or schedule to YouTube, TikTok, Instagram, X, Facebook, LinkedIn and Threads, or run automated series that generate and post new episodes on schedule. Exposes the full Faceless public API as MCP tools: videos, series, posts, calendar, analytics and credits.",
+  "author": {
+    "name": "Faceless.so",
+    "url": "https://faceless.so"
+  },
+  "homepage": "https://faceless.so",
+  "documentation": "https://faceless.so/developers",
+  "support": "https://faceless.so/contact",
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.js"
+      ],
+      "env": {
+        "FACELESS_API_KEY": "${user_config.api_key}"
+      }
+    }
+  },
+  "user_config": {
+    "api_key": {
+      "type": "string",
+      "title": "Faceless API key",
+      "description": "Create one in your team settings at https://faceless.so/team",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "keywords": [
+    "faceless",
+    "ai-video",
+    "youtube",
+    "tiktok",
+    "video-generation"
+  ],
+  "license": "MIT",
+  "privacy_policies": [
+    "https://faceless.so/privacy"
+  ],
+  "compatibility": {
+    "runtimes": {
+      "node": ">=18"
+    }
+  }
+}
