@@ -1,5 +1,7 @@
 # Faceless for Claude Desktop
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-side-products-faceless-desktop-extension-555a1d45/badge.svg)](https://www.tensorblock.co/mcp/servers/github-side-products-faceless-desktop-extension-555a1d45)
+
 Create, render and publish AI faceless videos with [Faceless.so](https://faceless.so) from Claude Desktop.
 
 ## Setup
